@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bottlar | Minecraft Thumbnail Designer</title>
+<style>
+/* 🔥 Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+body { background:#0a0a0a; color:white; scroll-behavior:smooth; }
+
+/* 🔥 Header */
+header{
+  padding:120px 20px;
+  background:linear-gradient(135deg,#00ff88,#00c3ff);
+  text-align:center;
+  animation: fadeIn 2s ease;
+}
+
+header h1{
+  font-size:4rem;
+  letter-spacing:3px;
+  color:#fff;
+  text-shadow:0 0 10px #00ff88, 0 0 20px #00c3ff;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+header p{
+  font-size:1.4rem;
+  margin:20px 0 30px;
+  animation: fadeIn 3s ease;
+}
+
+.btn{
+  display:inline-block;
+  padding:15px 35px;
+  background:black;
+  color:white;
+  border-radius:12px;
+  font-weight:bold;
+  text-decoration:none;
+  transition:0.3s;
+  animation: fadeIn 4s ease;
+}
+
+.btn:hover{
+  background:white;
+  color:black;
+  transform:scale(1.1);
+}
+
+/* 🔥 Sections */
+section{
+  padding:70px 30px;
+  text-align:center;
+}
+
+section h2{
+  font-size:2.2rem;
+  margin-bottom:30px;
+  color:#00ff88;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* 🔥 Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.grid img{
+  width:100%;
+  border-radius:15px;
+  transition:0.4s;
+  cursor:pointer;
+  filter: brightness(0.95);
+}
+
+.grid img:hover{
+  transform:scale(1.1) rotate(2deg);
+  box-shadow:0 0 30px #00ff88,0 0 50px #00c3ff;
+  filter: brightness(1);
+}
+
+/* 🔥 About */
+.about{
+  background:#161616;
+}
+
+/* 🔥 Contact */
+#contact p{
+  margin:10px 0;
+  font-size:1.1rem;
+}
+
+/* 🔥 Footer */
+footer{
+  text-align:center;
+  background:black;
+  padding:20px;
+  font-size:0.9rem;
+}
+
+/* 🔥 Animations */
+@keyframes glow{
+  from { text-shadow:0 0 10px #00ff88,0 0 20px #00c3ff; }
+  to { text-shadow:0 0 25px #00ff88,0 0 35px #00c3ff; }
+}
+
+@keyframes fadeIn{
+  from { opacity:0; transform:translateY(-20px);}
+  to { opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bottlar</h1>
+  <p>Minecraft Thumbnail Designer 🚀</p>
+  <a class="btn" href="#contact">Hire Me</a>
+</header>
+
+<section>
+  <h2>🔥 My Thumbnails</h2>
+  <div class="grid">
+    <img src="thumb1.jpg">
+    <img src="thumb2.jpg">
+    <img src="thumb3.jpg">
+    <img src="thumb4.jpg">
+    <img src="thumb5.jpg">
+    <img src="thumb6.jpg">
+  </div>
+</section>
+
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    I design Minecraft thumbnails that grab attention and boost clicks! 
+    Strong colors, bold text, and high-energy vibes. Perfect for YouTube.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📸 Instagram: <a href="https://instagram.com/bottlaralways" target="_blank" style="color:#00ff88;">@bottlaralways</a></p>
+</section>
+
+<footer>
+  © 2026 Bottlar • Minecraft Thumbnail Designer
+</footer>
+
+</body>
+</html>
